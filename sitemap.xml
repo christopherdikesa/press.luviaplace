@@ -11,6 +11,12 @@
         <priority>1.0</priority>
     </url>
     <url>
+        <loc>https://press.luviaplace.com/articles/27.html</loc>
+        <lastmod>2026-12-11</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://press.luviaplace.com/post.html?id=1</loc>
         <lastmod>2026-06-27</lastmod>
         <changefreq>weekly</changefreq>
